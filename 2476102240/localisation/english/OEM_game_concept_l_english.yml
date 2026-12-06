@@ -1,0 +1,14 @@
+﻿l_english: 
+
+ concept_oem_tech_destroyer: "$tech_destroyers$"
+ concept_oem_tech_destroyer_desc: "§IUnlocks Ship Class:§! $tech_destroyers$ $DOUBLE_NEW_LINE$§L$tech_destroyers_desc$§!"
+ 
+ concept_oem_tech_fusion_power: "$tech_fusion_power$"
+ concept_oem_tech_fusion_power_desc: "§HUnlocks Component:§! $tech_fusion_power$ $DOUBLE_NEW_LINE$§L$tech_fusion_power_desc$§!"
+
+ concept_oem_tech_missiles_2: "$tech_missiles_2$"
+ concept_oem_tech_missiles_2_desc: "§HUnlocks Component:§! $tech_missiles_2$ $DOUBLE_NEW_LINE$§L$tech_missiles_2_desc$§!"
+ 
+ concept_oem_tech_autocannons_1: "$tech_autocannons_1$"
+ concept_oem_tech_autocannons_1_desc: "§HUnlocks Component:§! $tech_autocannons_1$ $DOUBLE_NEW_LINE$§L$tech_autocannons_1_desc$§!"
+ 

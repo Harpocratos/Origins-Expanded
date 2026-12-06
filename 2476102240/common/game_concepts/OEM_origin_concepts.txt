@@ -1,0 +1,15 @@
+concept_oem_tech_destroyer = {
+	icon = "gfx/interface/icons/technologies/tech_destroyers.dds"
+}
+
+concept_oem_tech_fusion_power = {
+	icon = "gfx/interface/icons/technologies/tech_fusion_power.dds"
+}
+
+concept_oem_tech_missiles_2 = {
+	icon = "gfx/interface/icons/technologies/tech_missiles_2.dds"
+}
+
+concept_oem_tech_autocannons_1 = {
+	icon = "gfx/interface/icons/technologies/tech_autocannons_1.dds"
+}
